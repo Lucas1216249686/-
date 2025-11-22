@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Kyōshi - Grad Exam English Grader",
+  "description": "A professional AI-powered grading assistant for the Chinese Graduate Entrance Exam (English II). Upload your essay and chart to receive instant scoring based on official grading criteria.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
